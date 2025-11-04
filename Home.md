@@ -1,3 +1,10 @@
-Welcome to the docker wiki!
+# Docker
 
-lets create our 1st page...
+Assignment 1
+Tasks To Be Performed:
+1.Pull Ubuntu container
+2.Run this container and map port 80 on the local 
+3.Install Apache2 on this container 
+4.Check if you are able to access the Apache page on your browser
+
+ 
