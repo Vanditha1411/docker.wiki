@@ -90,5 +90,29 @@
 
 
 
+## >>Assignment 4
+
+### Tasks To Be Performed:
+### Create a Dockerfile with the following specs:
+### ● Ubuntu container
+### ● Apache2 installed
+### ● Apache2 should automatically run once the container starts
+
+### Commands
+
+###    28  sudo nano Dockerfile
+###    29  sudo docker build . -t doc
+###    30  sudo docker images
+###    31  sudo docker run -itd -p 99:80 doc
+###    32  sudo docker ps
+
+### From ubuntu
+### RUN apt-get update
+### RUN apt install apache2 -y
+### ENTRYPOINT apachectl -D FOREGROUND
+
+
+
+Assignment 5
 
 
