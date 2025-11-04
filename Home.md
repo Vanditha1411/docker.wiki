@@ -8,21 +8,34 @@
 ### 3.Install Apache2 on this container 
 ### 4.Check if you are able to access the Apache page on your browser
 
+Launch an ec2 instance and connect with it
  
 ## commands
 
 ***
 
 ###    1 sudo apt update
+after connecting with our ec2 firstly we have to update our machine
 ###    2 sudo apt install docker.io
+install docker after updating
 ###    3 docker --version
+To know docker is successfully installed or not and to know version of docker 
 ###    4 sudo docker pull ubuntu
+pulls the image from repository 
 ###    5 sudo docker images
+To check images and check whether our ubuntu image got installed or not
 ###    6 sudo docker ps
+to see the containers in running state ,we cant find any containers here because we have not created
 ###    7 sudo docker ps -a
+to see the containers in running state,we cant find any
 ###    8 sudo docker run -itd -p 80:80 ubuntu
+Creating container,have to mention the port since the problem statement asks, here id will be created
 ###    9 sudo docker ps
+to check our container is present or not 
 ###    10 sudo docker exec -it 6b488a8a5f8c bash
+to go inside this container or to start the container
+-it to run in interactive mode
+6b488a8a5f8c container id
 ###    11 history
 
 
