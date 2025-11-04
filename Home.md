@@ -60,6 +60,35 @@
 ###    19  sudo docker exec -it 05150b51fb613778ee3a10d2701b498589c160c2f4c8fb5a79fe7a7578fd6036 bash
 
 
+## >>Assignment 3
+## Tasks To Be Performed:
+### 1. Use the saved image in the previous assignment
+### 2. Upload this image on Docker Hub
+### 3. On a separate machine pull this Docker Hub image and launch it on port
+### 80
+### 4. Start the Apache2 service
+### 5. Verify if you are able to see the Apache2 service
+
+## Commands
+
+###    21  sudo docker login
+###    22  sudo docker images
+###    23  sudo docker tag new-task pass1920/docker1
+###    24  sudo docker images
+###    25  sudo docker push pass1920/docker1
+###    26  history
+
+###     1  apt-get update
+###     2  apt install apache2 -y
+###     3  service apache2 status
+###     4  service apache2 start
+###     5  service apache2 status
+###     6  history
+###     7  exit
+###     8  service apache2 start
+###     9  history
+
+
 
 
 
