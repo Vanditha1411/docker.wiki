@@ -35,16 +35,16 @@ to check our container is present or not
 ###    10 sudo docker exec -it 6b488a8a5f8c bash
 to go inside this container or to start the container
 -it to run in interactive mode
-6b488a8a5f8c container id
-###    11 history
-
-
-
+6b488a8a5f8c container 
 ###     1  apt-get update
+now before installing apache 2 server we have to update 
 ###     2  apt install apache2 -y
 ###     3  service apache2 status
+to check status of apache2( whether it is running or not), now it will be not running
 ###     4  service apache2 start
+to run our apache2 server and expose this page 
 ###     5  service apache2 status
+now your apache2 server will be running, copy public ip address of ur instance and paste in your browser along with :80 because we have used port 80
 ###     6  history
 
 
