@@ -33,3 +33,33 @@
 ###     4  service apache2 start
 ###     5  service apache2 status
 ###     6  history
+
+
+
+## >>Assignment 2
+
+## Tasks To Be Performed:
+### 1. Save the image created in assignment 1 as a Docker image
+### 2. Launch container from this new image and map the port to 81
+### 3. Go inside the container and start the Apache2 service
+### 4. Check if you are able to access it on the browser
+
+### > commands
+
+###     8  service apache2 status
+###     9  service apache2 start
+###    10  service apache2 status
+
+###    12  clear
+###    13  sudo docker ps
+###    14  sudo docker commit 6b488a8a5f8c new-task
+###    15  sudo docker images
+###    16  sudo docker run -itd -p 81:80 new-task
+###    17  sudo docker exec -it 05150b51fb613778ee3a10d2701b498589c160c2f4c8fb5a79fe7a7578fd6036 bash
+###    18  sudo docker ps
+###    19  sudo docker exec -it 05150b51fb613778ee3a10d2701b498589c160c2f4c8fb5a79fe7a7578fd6036 bash
+
+
+
+
+
