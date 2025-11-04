@@ -113,6 +113,32 @@
 
 
 
-Assignment 5
+## >>Assignment 5
+
+### Tasks To Be Performed:
+### 1. Create a sample HTML file
+### 2. Use the Dockerfile from the previous task
+### 3. Replace this sample HTML file inside the Docker container with the default
+### page
+
+### Commands
+
+###    34  sudo cat Dockerfile 
+###    35  sudo nano index.html
+###    36  sudo nano Dockerfile 
+###    37  sudo docker build . -t work-5
+###    38  sudo docker run -itd -p 101:80 work-5
+###    39  curl 18.209.16.12:101
+###    40  sudo docker run -itd -p 120:80 work-5
+###    41  history
+
+### From ubuntu
+### RUN apt-get update
+### RUN apt install apache2 -y
+### ADD index.html /var/www/html/
+### ENTRYPOINT apachectl -D FOREGROUND
+
+### <h1>this is mang</h1>
+### <h3>this is a docker assignment class</h3>
 
 
