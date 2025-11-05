@@ -64,6 +64,7 @@ now your apache2 server will be running, copy public ip address of ur instance a
 ###    10  service apache2 status
 
 ###    12  clear
+to clear the screen
 ###    13  sudo docker ps
 ###    14  sudo docker commit 6b488a8a5f8c new-task
 ###    15  sudo docker images
